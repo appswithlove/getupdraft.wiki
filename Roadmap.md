@@ -20,11 +20,13 @@ Our Roadmap roadmap includes the following topics
 ## Updraft
 We constantly improve Updraft and develop new features.
 
-:white_large_square: 🚀 Jenkins Plugin
+:white_large_square: ✅ Jenkins Plugin
 
 :white_large_square: ❓ Fastlane Actions
 
 :white_large_square: ❓ Webhook
+
+:white_large_square: ❓ UDID
 
 
 ### Distribution
@@ -38,9 +40,9 @@ We constantly improve Updraft and develop new features.
 
 ### Usermanagement
  
- :white_large_square: 🚀 User & Permissions on project level
+ :white_large_square: ✅ User & Permissions on project level
  
- :white_large_square: 🚀 Add new Members to a project
+ :white_large_square: ✅ Add new Members to a project
 
 ### Information
 
