@@ -20,7 +20,7 @@ Our Roadmap roadmap includes the following topics
 ## Updraft
 We constantly improve Updraft and develop new features.
 
-:white_large_square: ✅ Jenkins Plugin
+✅ Jenkins Plugin
 
 :white_large_square: ❓ Fastlane Actions
 
