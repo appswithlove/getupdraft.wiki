@@ -40,9 +40,9 @@ We constantly improve Updraft and develop new features.
 
 ### Usermanagement
  
- :white_large_square: ✅ User & Permissions on project level
+✅ User & Permissions on project level
  
- :white_large_square: ✅ Add new Members to a project
+✅ Add new Members to a project
 
 ### Information
 
