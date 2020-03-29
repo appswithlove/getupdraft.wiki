@@ -55,9 +55,16 @@ We constantly improve Updraft and develop new features.
 ### Information/ Notifications
 
 :white_large_square: ❓ Receiving notifications about new feedbacks & bugs
+
 :white_large_square: ❓ Configure notifications about new builds on app level
 
+### Customization
 
+:white_large_square: ❓ Download Page
+
+:white_large_square: ❓ Customized URL
+
+✅Get your own Subdomain
 
 
 
