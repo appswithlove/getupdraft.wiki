@@ -21,9 +21,13 @@ Our Roadmap roadmap includes the following topics
 We constantly improve Updraft and develop new features.
 
 ✅ Jenkins Plugin
+
 ✅ Gitlab CI
+
 ✅ Teamcity CI
+
 ✅ Gradle Plugin
+
 ✅ Fastlane Plugin
 
 :white_large_square: ❓ Fastlane Actions
