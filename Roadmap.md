@@ -21,6 +21,10 @@ Our Roadmap roadmap includes the following topics
 We constantly improve Updraft and develop new features.
 
 ✅ Jenkins Plugin
+✅ Gitlab CI
+✅ Teamcity CI
+✅ Gradle Plugin
+✅ Fastlane Plugin
 
 :white_large_square: ❓ Fastlane Actions
 
@@ -30,13 +34,13 @@ We constantly improve Updraft and develop new features.
 
 
 ### Distribution
- :white_large_square: 🚀 Testers & Groups on project level
+✅🚀 Testers & Groups on project level
  
- :white_large_square: 🚀 add new single Testers
+✅🚀 add new single Testers
 
- :white_large_square: 🚀 add new single Testers to a group
+✅ 🚀 add new single Testers to a group
 
- :white_large_square: 🚀 import Testers with the help of a .csv file
+✅ 🚀 import Testers with the help of a .csv file
 
 ### Usermanagement
  
@@ -44,9 +48,10 @@ We constantly improve Updraft and develop new features.
  
 ✅ Add new Members to a project
 
-### Information
+### Information/ Notifications
 
 :white_large_square: ❓ Receiving notifications about new feedbacks & bugs
+:white_large_square: ❓ Configure notifications about new builds on app level
 
 
 
