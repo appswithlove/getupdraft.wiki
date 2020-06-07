@@ -34,7 +34,7 @@ We constantly improve Updraft and develop new features.
 
 :white_large_square: ❓ Webhook
 
-:white_large_square: ❓ UDID
+✅ ❓ [Get your UDID](https://getupdraft.com/get-my-udid)
 
 
 ### Distribution
