@@ -97,6 +97,10 @@ We constantly improve Updraft and develop new features.
 
 ✅ Project permission management for owner of an organization
 
+🚀 Transfer ownership of an organization
+
+🚀 App testers dashboard
+
 :white_large_square: ❓ permission on app level
 
 ✅ 2-Step Authentication
