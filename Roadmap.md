@@ -91,17 +91,19 @@ We constantly improve Updraft and develop new features.
 
 ✅ User & Permissions on project level
 
-✅ Add new Members to a project
+✅ Add new members to a project
 
 ✅ Notify new project members about new app versions
 
-✅ Project Permission management for Owner of an Organization
+✅ Project permission management for owner of an organization
 
-:white_large_square: ❓ Project Permission on app level
+:white_large_square: ❓ permission on app level
 
 ✅ 2-Step Authentication
 
-✅ 2-Step Authentication enforce
+✅ 2-Step Authentication enforce for all users
+
+🚀 2-Step Authentication enforce single users
 
 ### Information/ Notifications
 
@@ -111,31 +113,60 @@ We constantly improve Updraft and develop new features.
 
 ✅ Configure notifications about new builds on app level for project members
 
+✅ Receiving notifications when added to a new app project
+
+:white_large_square: ❓ receiving notification when added to a new app
+
 :white_large_square: ❓ App Visibility - enable/ disable if app is available on the mobile-web-app
 
 ### Customization
 
-✅ Customized Download Page (Enterprise Plan only)
+✅ Customized app installation download page (Enterprise Plan only)
 
-✅ Customized E-Mail Template for Installation e-mail (Enterprise Plan only)
+✅ Customized E-Mail template for app installation e-mail (Enterprise Plan only)
 
-✅ Get your own Subdomain
+✅ Get your own subdomain
+
+✅ Custom SMTP (Enterprise Plan only)
+
+🚀 Custom storage provider (S3)
 
 ### App Settings / App Overview
 
 ✅ AAB file support
 
+✅ AAB CURL / API upload
+
+🚀 AAB default KEY
+
 ✅ Private or Public Apps
 
-### Varia
+### SSO / Authentication
 
-✅ SSO Google Workspace (Enterpise Only)
+✅ SSO Google Workspace (Enterprise Plan only)
 
-:white_large_square: ❓ SAML (Enterpise Only)
+🚀 OKTA
+
+🚀 Azure AD
+
+🚀 Apple login
 
 ✅ Facebook Login
 
 ✅ Google Login
 
+### Varia
+
+🚀 Apps
+
+🚀 Request all your Owner account data (GDPR)
+
+🚀 Custom app icons
+
+✅ List of Organizations
+
+✅ inform users about expired enterprise certificate when installing an app
+
+✅ inform users about expected OS-version when installing an app
 
 
