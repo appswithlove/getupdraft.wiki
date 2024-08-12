@@ -1,15 +1,15 @@
-# Updraft App Distribution Roadmap 2022
+# Updraft App Distribution Roadmap 2024 and ff
 
 ## Summary
-In this repository, you will find the Roadmap 2022 for the Updraft development. You can find information about the features we plan to implement agile within iterations.
+In this repository, you will find the Roadmap 2024 for the Updraft development. You can find information about the features we plan to implement agile within iterations.
 
 Legend of progress:
 
 :white_large_square: ❓  work not started yet (in planning/ in discussion)
 
- :white_large_square: 🚀 in progress
+:white_large_square: 🚀 in progress
 
- ✅ work completed
+✅ work completed
 
 # Themes
 Our Roadmap roadmap includes the following topics
@@ -22,11 +22,11 @@ We constantly improve Updraft and develop new features.
 
 ### Integrations
 
-:white_large_square: ❓ Fastlane Actions
-
 :white_large_square: ❓ UDID CLI
 
 :white_large_square: ❓ Jira
+
+✅ Fastlane Actions
 
 ✅ Jenkins Plugin
 
@@ -48,6 +48,13 @@ We constantly improve Updraft and develop new features.
 
 
 ### App Distribution
+
+:white_large_square: 🚀 Import Groups by .csv
+:white_large_square: ❓ Store Status
+
+✅ App Store Submit
+
+✅ Play Store Submit
 
 ✅ Beta Releases (one installation link for two Apps from two OS-Systems)
 
@@ -76,8 +83,6 @@ We constantly improve Updraft and develop new features.
 
 :white_large_square: ❓ Customized download URL
 
-:white_large_square: ❓ bulk upload groups
-
 :white_large_square: ❓ invite testers via e-mail
 
 :white_large_square: ❓ collect testers UDID
@@ -86,6 +91,7 @@ We constantly improve Updraft and develop new features.
 
 
 ### [Usermanagement](https://docs.getupdraft.com/dashboard/usermanagement)
+🚀 Permission Groups (Map your SSO groups)
 
 ✅ User list for Organization Owner
 
@@ -97,17 +103,17 @@ We constantly improve Updraft and develop new features.
 
 ✅ Project permission management for owner of an organization
 
-🚀 Transfer ownership of an organization
+✅ Transfer ownership of an organization
 
 🚀 App testers dashboard
 
-:white_large_square: ❓ permission on app level
+🚀 advanced permission on app level
 
 ✅ 2-Step Authentication
 
 ✅ 2-Step Authentication enforce for all users
 
-🚀 2-Step Authentication enforce single users
+✅ 2-Step Authentication enforce single users
 
 ### Information/ Notifications
 
@@ -133,7 +139,7 @@ We constantly improve Updraft and develop new features.
 
 ✅ Custom SMTP (Enterprise Plan only)
 
-🚀 Custom storage provider (S3)
+✅  Custom storage provider (S3)
 
 ### App Settings / App Overview
 
@@ -141,7 +147,11 @@ We constantly improve Updraft and develop new features.
 
 ✅ AAB CURL / API upload
 
-🚀 AAB default KEY
+✅ AAB default KEY
+
+✅ AAB resigning 
+
+✅ .ipa resigning with new distribution certificates and provisioning profiles
 
 ✅ Private or Public Apps
 
@@ -149,11 +159,15 @@ We constantly improve Updraft and develop new features.
 
 ✅ SSO Google Workspace (Enterprise Plan only)
 
-🚀 OKTA
+✅ OKTA
 
-🚀 Azure AD
+✅ Azure AD / Microsoft Entra
 
-🚀 Apple login
+🚀 Custom SAML
+
+🚀 OpenID
+
+✅ Apple login
 
 ✅ Facebook Login
 
@@ -161,9 +175,9 @@ We constantly improve Updraft and develop new features.
 
 ### Varia
 
-🚀 Apps
+✅  Enterprise Apps
 
-🚀 Request all your Owner account data (GDPR)
+✅  Request all your Owner account data (GDPR)
 
 🚀 Custom app icons
 
