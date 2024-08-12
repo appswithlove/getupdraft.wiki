@@ -50,6 +50,7 @@ We constantly improve Updraft and develop new features.
 ### App Distribution
 
 :white_large_square: 🚀 Import Groups by .csv
+
 :white_large_square: ❓ Store Status
 
 ✅ App Store Submit
@@ -78,8 +79,7 @@ We constantly improve Updraft and develop new features.
 
 ✅ import Testers with the help of a .csv file
 
-
-:white_large_square: ❓ Customized download page (Paid Plan)
+✅ Customized download page (Paid Plan)
 
 :white_large_square: ❓ Customized download URL
 
